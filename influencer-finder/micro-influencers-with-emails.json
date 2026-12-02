@@ -1,0 +1,15 @@
+{
+  "keywords": [
+    "vegan recipes",
+    "home workout"
+  ],
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "minFollowers": 5000,
+  "maxFollowers": 100000,
+  "onlyWithEmail": true,
+  "maxCreators": 30
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "Datapika Tasks: Reddit, TikTok and influencer scraping",
-  "description": "65 tested inputs for the Datapika scrapers on Apify, each with curl, Python and JavaScript calls: Reddit posts, comments, subreddits, users and Reddit Answers without a Reddit API key; TikTok, Douyin, Bilibili and Kuaishou videos, comments and subtitles; TikTok, Instagram, YouTube and Twitch influencers with emails and engagement. Billed per result.",
+  "description": "70 tested inputs for the Datapika scrapers on Apify, each with curl, Python and JavaScript calls: Reddit posts, comments, subreddits, users and Reddit Answers without a Reddit API key; TikTok, Douyin, Bilibili and Kuaishou videos, comments and subtitles; TikTok, Instagram, YouTube and Twitch influencers with emails and engagement. Billed per result.",
   "folders": [
     "docs"
   ],

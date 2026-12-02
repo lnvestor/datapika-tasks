@@ -99,6 +99,10 @@ console.log(items);
 
 Yes. Save the task and add a schedule in Apify, e.g. every hour or every morning, and connect a webhook, Slack, Google Sheets or Zapier.
 
+### How do I get it as an RSS feed?
+
+Schedule the task, then add this URL to your feed reader: https://api.apify.com/v2/actor-tasks/TASK_ID/runs/last/dataset/items?format=rss&fields=title,url,createdAt,id&outputFields=title,link,pubDate,guid&token=TOKEN (use a separate token).
+
 ### Why not use Reddit's RSS?
 
 RSS items carry little data. This returns score, comment count, flair, media URLs and the full post text in JSON or CSV.

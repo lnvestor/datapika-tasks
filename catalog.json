@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-23",
- "count": 65,
+ "generatedAt": "2026-12-02",
+ "count": 70,
  "tasks": [
   {
    "slug": "nano-influencers-tiktok-instagram",
@@ -501,6 +501,186 @@
    ],
    "testedAt": "2026-11-23",
    "page": "https://datapika.com/tasks/influencer-finder/podcast-hosts-with-emails"
+  },
+  {
+   "slug": "micro-influencers-with-emails",
+   "title": "Micro Influencers With Emails: TikTok, Instagram, YouTube",
+   "actor": "openclawai/influencer-finder",
+   "description": "Find micro influencers (5K-100K followers) by niche on TikTok, Instagram and YouTube, with engagement and the emails they publish. No login.",
+   "input": {
+    "keywords": [
+     "vegan recipes",
+     "home workout"
+    ],
+    "platforms": [
+     "tiktok",
+     "instagram",
+     "youtube"
+    ],
+    "minFollowers": 5000,
+    "maxFollowers": 100000,
+    "onlyWithEmail": true,
+    "maxCreators": 30
+   },
+   "inputFile": "influencer-finder/micro-influencers-with-emails.json",
+   "doc": "docs/influencer-finder/micro-influencers-with-emails.md",
+   "outputFields": [
+    "name",
+    "handle",
+    "platform",
+    "followers",
+    "engagement_rate_pct",
+    "view_rate_pct",
+    "email",
+    "email_status",
+    "lead_score",
+    "lead_grade",
+    "matched_keyword",
+    "profile_url"
+   ],
+   "testedAt": "2026-12-02",
+   "page": "https://datapika.com/tasks/influencer-finder/micro-influencers-with-emails"
+  },
+  {
+   "slug": "youtubers-with-emails-by-niche",
+   "title": "YouTuber Finder: YouTube Creators With Emails by Niche",
+   "actor": "openclawai/influencer-finder",
+   "description": "Find YouTubers by niche with subscribers, recent views and the business emails they publish. Export CSV, JSON or Excel. No login, no API key.",
+   "input": {
+    "keywords": [
+     "personal finance",
+     "budget travel"
+    ],
+    "platforms": [
+     "youtube"
+    ],
+    "onlyWithEmail": true,
+    "maxCreators": 25
+   },
+   "inputFile": "influencer-finder/youtubers-with-emails-by-niche.json",
+   "doc": "docs/influencer-finder/youtubers-with-emails-by-niche.md",
+   "outputFields": [
+    "name",
+    "handle",
+    "platform",
+    "followers",
+    "engagement_rate_pct",
+    "view_rate_pct",
+    "email",
+    "email_status",
+    "lead_score",
+    "lead_grade",
+    "matched_keyword",
+    "profile_url"
+   ],
+   "testedAt": "2026-12-02",
+   "page": "https://datapika.com/tasks/influencer-finder/youtubers-with-emails-by-niche"
+  },
+  {
+   "slug": "tiktok-email-finder-by-niche",
+   "title": "TikTok Email Finder: Creator Emails by Niche",
+   "actor": "openclawai/influencer-finder",
+   "description": "Find TikTok creators by keyword and get the emails they publish, with followers and engagement from recent videos. No login. CSV, JSON or Excel.",
+   "input": {
+    "keywords": [
+     "small business tips",
+     "real estate agent"
+    ],
+    "platforms": [
+     "tiktok"
+    ],
+    "onlyWithEmail": true,
+    "maxCreators": 25
+   },
+   "inputFile": "influencer-finder/tiktok-email-finder-by-niche.json",
+   "doc": "docs/influencer-finder/tiktok-email-finder-by-niche.md",
+   "outputFields": [
+    "name",
+    "handle",
+    "platform",
+    "followers",
+    "engagement_rate_pct",
+    "view_rate_pct",
+    "email",
+    "email_status",
+    "lead_score",
+    "lead_grade",
+    "matched_keyword",
+    "profile_url"
+   ],
+   "testedAt": "2026-12-02",
+   "page": "https://datapika.com/tasks/influencer-finder/tiktok-email-finder-by-niche"
+  },
+  {
+   "slug": "instagram-email-finder-by-niche",
+   "title": "Instagram Email Finder: Creator Emails by Niche",
+   "actor": "openclawai/influencer-finder",
+   "description": "Find Instagram creators and businesses by niche with the emails they publish, followers and engagement. No login, no cookies. CSV, JSON or Excel.",
+   "input": {
+    "keywords": [
+     "interior designer",
+     "wedding photographer"
+    ],
+    "platforms": [
+     "instagram"
+    ],
+    "onlyWithEmail": true,
+    "maxCreators": 25
+   },
+   "inputFile": "influencer-finder/instagram-email-finder-by-niche.json",
+   "doc": "docs/influencer-finder/instagram-email-finder-by-niche.md",
+   "outputFields": [
+    "name",
+    "handle",
+    "platform",
+    "followers",
+    "engagement_rate_pct",
+    "email",
+    "email_status",
+    "lead_score",
+    "lead_grade",
+    "matched_keyword",
+    "profile_url"
+   ],
+   "testedAt": "2026-12-02",
+   "page": "https://datapika.com/tasks/influencer-finder/instagram-email-finder-by-niche"
+  },
+  {
+   "slug": "influencer-database-by-niche",
+   "title": "Influencer Database by Niche: TikTok, Instagram and YouTube",
+   "actor": "openclawai/influencer-finder",
+   "description": "Build your own influencer database by niche across TikTok, Instagram and YouTube: followers, engagement, sponsored posts and published emails.",
+   "input": {
+    "keywords": [
+     "coffee",
+     "yoga",
+     "sustainable fashion"
+    ],
+    "platforms": [
+     "tiktok",
+     "instagram",
+     "youtube"
+    ],
+    "maxCreators": 40
+   },
+   "inputFile": "influencer-finder/influencer-database-by-niche.json",
+   "doc": "docs/influencer-finder/influencer-database-by-niche.md",
+   "outputFields": [
+    "name",
+    "handle",
+    "platform",
+    "followers",
+    "engagement_rate_pct",
+    "view_rate_pct",
+    "email",
+    "email_status",
+    "lead_score",
+    "lead_grade",
+    "matched_keyword",
+    "profile_url"
+   ],
+   "testedAt": "2026-12-02",
+   "page": "https://datapika.com/tasks/influencer-finder/influencer-database-by-niche"
   },
   {
    "slug": "wallstreetbets-tracker-top-posts",
